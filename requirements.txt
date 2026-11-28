@@ -1,0 +1,7 @@
+pandas>=2.0
+numpy>=1.26
+matplotlib>=3.8
+seaborn>=0.13
+openpyxl>=3.1
+mysql-connector-python>=8.0   # Phase 4 (loading into MySQL)
+jupyter>=1.0                  # optional, for notebooks
